@@ -49,7 +49,7 @@ export function stubResponse(
       "The DealDesk MCP server is currently a Phase 0 stub. This tool " +
       "is registered with its real input schema but does not yet call " +
       "the DealDesk API. End-to-end implementation is tracked at " +
-      "https://github.com/dealdesk/dealdesk-mcp/issues.",
+      "https://github.com/aframe915/dealdesk-mcp/issues.",
   };
   return {
     content: [{ type: "text", text: JSON.stringify(body, null, 2) }],

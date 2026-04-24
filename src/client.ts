@@ -13,7 +13,7 @@
  * actionable messages back to the MCP client (Claude Desktop etc.).
  */
 
-const USER_AGENT = "dealdesk-mcp/0.1.0-stub (+https://github.com/dealdesk/dealdesk-mcp)";
+const USER_AGENT = "dealdesk-mcp/0.1.0-stub (+https://github.com/aframe915/dealdesk-mcp)";
 
 export interface DealDeskClientOptions {
   apiKey: string | undefined;
@@ -87,7 +87,7 @@ export function createDealDeskClient(
     if (!apiKey) {
       throw new DealDeskAuthError(
         "DEALDESK_API_KEY is not set. Configure it in your MCP client's " +
-          "env block. See https://github.com/dealdesk/dealdesk-mcp#install.",
+          "env block. See https://github.com/aframe915/dealdesk-mcp#install.",
       );
     }
     return apiKey;

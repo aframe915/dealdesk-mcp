@@ -97,7 +97,7 @@ keys have a monthly quota that lifts with a paid DealDesk plan.
 ### From source (contributors)
 
 ```bash
-git clone https://github.com/dealdesk/dealdesk-mcp.git
+git clone https://github.com/aframe915/dealdesk-mcp.git
 cd dealdesk-mcp
 npm install
 npm run build
