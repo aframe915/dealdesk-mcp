@@ -1,0 +1,65 @@
+{
+  "name": "@dealdesk/mcp",
+  "version": "0.1.0-stub",
+  "description": "Model Context Protocol server for DealDesk — AI-native deal pipeline for enterprise CRE brokerages.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "dealdesk-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "dealdesk",
+    "cre",
+    "commercial-real-estate",
+    "lease-abstraction",
+    "loi",
+    "brokerage",
+    "claude",
+    "anthropic"
+  ],
+  "author": "DealDesk <hello@dealdesk.com>",
+  "license": "MIT",
+  "homepage": "https://dealdesk.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dealdesk/dealdesk-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/dealdesk/dealdesk-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.4.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
