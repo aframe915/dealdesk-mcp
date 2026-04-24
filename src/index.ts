@@ -97,8 +97,12 @@ async function main(): Promise<void> {
     })),
   }));
 
-  server.setRequestHandler(CallToolRequestSchema, async (request) => {
-    const tool = tools.find((t) => t.name === request.params.name);
+  server.setRequestHandler(
+    CallToolRequestSchema,
+    async (request: {
+      params: { name: string; arguments?: Record<string, unknown> };
+    }) => {
+      const tool = tools.find((t) => t.name === request.params.name);
     if (!tool) {
       return {
         content: [
@@ -130,7 +134,8 @@ async function main(): Promise<void> {
         isError: true,
       };
     }
-  });
+    },
+  );
 
   const transport = new StdioServerTransport();
   await server.connect(transport);
